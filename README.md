@@ -11,3 +11,7 @@ A React app project to consolidate some of the basics of React. Built using Vite
 
 - I initially created this in a private repo, alongside multiple projects, but have now moved it to its own repo.
 - Partway through, I came across [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/). I switched to that mid-project in order to get going in creating better commit messages.
+
+### Screen recording
+
+[react-studio-ghibli.zip](https://github.com/user-attachments/files/35485309/react-studio-ghibli.zip)
